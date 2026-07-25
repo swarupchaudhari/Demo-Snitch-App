@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Snitch — Confidential Reporting, Reimagined
 
 A single-page concept site for an anonymous incident-reporting drop box, built with **React**, **Vite**, and **Tailwind CSS**. Fully componentized, no backend — a self-contained frontend demo.
@@ -101,3 +102,6 @@ This is a demo/portfolio piece showcasing a componentized React + Tailwind singl
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+=======
+# Demo-Snitch-App
+>>>>>>> 305ac3d82f5eb5ae627191359be534e3cb7bf4ab
